@@ -13,9 +13,9 @@ Describe what you want in a chat and get real products from the
 
 ## Features
 
-| Assignment item | How it works |
+| Feature | How it works |
 |---|---|
-| **Chat** | Send a request in plain language and follow up in the same chat ("only Samsung", "cheaper ones", "up to $1500 then") |
+| **Chat** | Send a request in plain language and follow up in the same chat ("only Samsung", "add sports shoes", "up to $1500 then") |
 | **Product discovery** | The model reads the request; the server runs typed searches against DummyJSON and decides which data reaches the screen |
 | **Product cards** | Title, full description, price and image. Each group is a one-row carousel with a "View all" grid; "No matches found" when nothing fits |
 | **Persistence** | Chats live in SQLite on the server. The chat id is in the URL (`/chat/:id`), so a refresh reloads the same chat |
@@ -32,8 +32,7 @@ Describe what you want in a chat and get real products from the
 
 - [uv](https://docs.astral.sh/uv/) (installs Python 3.13 for you). Tested with uv 0.13.
 - Node.js and npm. Tested with Node 26.13 and npm 11.3.
-- A free Gemini API key from [Google AI Studio](https://aistudio.google.com) (**Get API key**
-  → **Create API key**). Only the real app and the evals need it; tests and e2e don't.
+- A [Gemini API key](https://aistudio.google.com). Only the real app and the evals need it; tests and e2e don't.
 
 ### Get the code
 
@@ -183,10 +182,10 @@ React + TS (Vite)                FastAPI (async)                              Ex
 
 ## Key decisions and alternatives
 
-| Decision | Why (tied to the task) |
+| Decision | Why |
 |---|---|
 | Tool calling with our own loop | The model sees every search result, can search again when nothing fits, handles several requests in one message, and makes no call for off-topic messages. Our code stays in control of what runs |
-| The model returns ids, the server builds cards | Cards can't show invented products or prices |
+| | The model picks from search results; the server builds the cards | Cards can't show invented products or prices | |
 | Python + FastAPI + Pydantic | One model gives request validation, tool-argument checks, API docs and the TypeScript types |
 | Async everywhere | The server mostly waits on the model and DummyJSON; the searches of one message run at the same time |
 | SQLite + SQLAlchemy async + Alembic | Local with no setup, real transactions, and migrations that keep old chats |
@@ -264,7 +263,7 @@ explicitly with `product_ids` (`[]` when nothing fits). The rule lives in
   requests, each with its own limit; one search per request, run at the same time; one group
   per request.
 
-### Why cards can't show invented products
+### Product data integrity
 
 `show_results` names a `search_id` per group, and optionally a subset of that search's ids. The
 server builds every card from that search's real results, in the search's order. Ids from
@@ -328,9 +327,7 @@ search) and must pass in **every**
 run. **Judgment** checks (declared limits, required and forbidden products, refinements) must
 pass in 2 of 3 runs.
 
-Results with `gemini-3.5-flash-lite`, 2026-12-01. The first column is before the accurate
-search feedback and the cap ending were added; the second is the current code (the three
-cases that change touches got 3 runs each, the rest 1 run as a regression check).
+Results with gemini-3.5-flash-lite, 2026-12-01. The three cases affected by the last change ran 3 times each; the rest ran once as a regression check.
 
 | Case | Result (gemini-3.5-flash-lite) |
 |---|---|
@@ -400,8 +397,6 @@ fakes stand in for Gemini, and MSW mocks the API in the frontend unit tests.
 - The real out-of-catalog handling in the default runs: the fake model answers "flight" with
   text only by rule, so only the `out-of-catalog` eval checks the real prompt and model.
 - Model quality beyond the 19 eval cases; 3 runs can miss a rare failure.
-- The reply **text**: the evals check what is shown, not the wording (except two heuristics: a
-  "?" in the vague reply, and no unsupported "silver" claim).
 - A real full disk (it is simulated inside SQLite with `max_page_count`), and a database file
   deleted while the server runs.
 - Several server processes, real touch devices, and browsers other than Chromium.
@@ -417,7 +412,7 @@ fakes stand in for Gemini, and MSW mocks the API in the frontend unit tests.
   the ones the user meant, for that turn.
 - **Attributes are matches only when the data states them.** DummyJSON rarely mentions colors,
   so "a silver phone" should give "No matches" plus related options. Without a declared limit
-  the model still put every phone in a match group (silver-phone, 1/3 and 0/1 above).
+  the model still put every phone in a match group (silver-phone in the eval table).
 - **Inside a category, the model decides what fits.** For "Samsung phones" it must leave out
   other brands; code forces an explicit choice, the evals measure it. Only regular plurals are
   matched ("knife"/"knives" is not).
