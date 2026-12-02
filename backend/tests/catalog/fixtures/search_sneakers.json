@@ -1,0 +1,35 @@
+{
+ "products": [
+  {
+   "id": 91,
+   "title": "Sports Sneakers Off White & Red",
+   "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+   "price": 119.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Off White",
+   "rating": 4.77,
+   "tags": [
+    "footwear",
+    "athletic shoes"
+   ]
+  },
+  {
+   "id": 92,
+   "title": "Sports Sneakers Off White Red",
+   "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+   "price": 109.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Off White",
+   "rating": 4.69,
+   "tags": [
+    "footwear",
+    "casual shoes"
+   ]
+  }
+ ],
+ "total": 2,
+ "skip": 0,
+ "limit": 2
+}

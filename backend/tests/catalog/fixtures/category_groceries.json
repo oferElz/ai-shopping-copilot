@@ -1,0 +1,334 @@
+{
+ "products": [
+  {
+   "id": 16,
+   "title": "Apple",
+   "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+   "price": 1.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.19,
+   "tags": [
+    "fruits"
+   ]
+  },
+  {
+   "id": 17,
+   "title": "Beef Steak",
+   "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+   "price": 12.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.47,
+   "tags": [
+    "meat"
+   ]
+  },
+  {
+   "id": 18,
+   "title": "Cat Food",
+   "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+   "price": 8.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.13,
+   "tags": [
+    "pet supplies",
+    "cat food"
+   ]
+  },
+  {
+   "id": 19,
+   "title": "Chicken Meat",
+   "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+   "price": 9.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.19,
+   "tags": [
+    "meat"
+   ]
+  },
+  {
+   "id": 20,
+   "title": "Cooking Oil",
+   "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+   "price": 4.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.8,
+   "tags": [
+    "cooking essentials"
+   ]
+  },
+  {
+   "id": 21,
+   "title": "Cucumber",
+   "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+   "price": 1.49,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.07,
+   "tags": [
+    "vegetables"
+   ]
+  },
+  {
+   "id": 22,
+   "title": "Dog Food",
+   "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+   "price": 10.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.55,
+   "tags": [
+    "pet supplies",
+    "dog food"
+   ]
+  },
+  {
+   "id": 23,
+   "title": "Eggs",
+   "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+   "price": 2.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp",
+   "category": "groceries",
+   "rating": 2.53,
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": 24,
+   "title": "Fish Steak",
+   "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+   "price": 14.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.78,
+   "tags": [
+    "seafood"
+   ]
+  },
+  {
+   "id": 25,
+   "title": "Green Bell Pepper",
+   "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+   "price": 1.29,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.25,
+   "tags": [
+    "vegetables"
+   ]
+  },
+  {
+   "id": 26,
+   "title": "Green Chili Pepper",
+   "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+   "price": 0.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.66,
+   "tags": [
+    "vegetables"
+   ]
+  },
+  {
+   "id": 27,
+   "title": "Honey Jar",
+   "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+   "price": 6.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.97,
+   "tags": [
+    "condiments"
+   ]
+  },
+  {
+   "id": 28,
+   "title": "Ice Cream",
+   "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+   "price": 5.49,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.39,
+   "tags": [
+    "desserts"
+   ]
+  },
+  {
+   "id": 29,
+   "title": "Juice",
+   "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+   "price": 3.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.94,
+   "tags": [
+    "beverages"
+   ]
+  },
+  {
+   "id": 30,
+   "title": "Kiwi",
+   "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+   "price": 2.49,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.93,
+   "tags": [
+    "fruits"
+   ]
+  },
+  {
+   "id": 31,
+   "title": "Lemon",
+   "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+   "price": 0.79,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.53,
+   "tags": [
+    "fruits"
+   ]
+  },
+  {
+   "id": 32,
+   "title": "Milk",
+   "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+   "price": 3.49,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp",
+   "category": "groceries",
+   "rating": 2.61,
+   "tags": [
+    "dairy"
+   ]
+  },
+  {
+   "id": 33,
+   "title": "Mulberry",
+   "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+   "price": 4.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.95,
+   "tags": [
+    "fruits"
+   ]
+  },
+  {
+   "id": 34,
+   "title": "Nescafe Coffee",
+   "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+   "price": 7.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.82,
+   "tags": [
+    "beverages",
+    "coffee"
+   ]
+  },
+  {
+   "id": 35,
+   "title": "Potatoes",
+   "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+   "price": 2.29,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.81,
+   "tags": [
+    "vegetables"
+   ]
+  },
+  {
+   "id": 36,
+   "title": "Protein Powder",
+   "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+   "price": 19.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.18,
+   "tags": [
+    "health supplements"
+   ]
+  },
+  {
+   "id": 37,
+   "title": "Red Onions",
+   "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+   "price": 1.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.2,
+   "tags": [
+    "vegetables"
+   ]
+  },
+  {
+   "id": 38,
+   "title": "Rice",
+   "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+   "price": 5.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.18,
+   "tags": [
+    "grains"
+   ]
+  },
+  {
+   "id": 39,
+   "title": "Soft Drinks",
+   "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+   "price": 1.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.75,
+   "tags": [
+    "beverages"
+   ]
+  },
+  {
+   "id": 40,
+   "title": "Strawberry",
+   "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+   "price": 3.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp",
+   "category": "groceries",
+   "rating": 3.08,
+   "tags": [
+    "fruits"
+   ]
+  },
+  {
+   "id": 41,
+   "title": "Tissue Paper Box",
+   "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+   "price": 2.49,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp",
+   "category": "groceries",
+   "rating": 2.69,
+   "tags": [
+    "household essentials"
+   ]
+  },
+  {
+   "id": 42,
+   "title": "Water",
+   "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+   "price": 0.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
+   "category": "groceries",
+   "rating": 4.96,
+   "tags": [
+    "beverages"
+   ]
+  }
+ ],
+ "total": 27,
+ "skip": 0,
+ "limit": 27
+}

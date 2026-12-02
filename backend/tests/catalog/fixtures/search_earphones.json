@@ -1,0 +1,21 @@
+{
+ "products": [
+  {
+   "id": 107,
+   "title": "Beats Flex Wireless Earphones",
+   "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+   "price": 49.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+   "category": "mobile-accessories",
+   "brand": "Beats",
+   "rating": 4.24,
+   "tags": [
+    "electronics",
+    "wireless earphones"
+   ]
+  }
+ ],
+ "total": 1,
+ "skip": 0,
+ "limit": 1
+}

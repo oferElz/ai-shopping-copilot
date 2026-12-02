@@ -1,0 +1,21 @@
+{
+ "products": [
+  {
+   "id": 101,
+   "title": "Apple AirPods Max Silver",
+   "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+   "price": 549.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+   "category": "mobile-accessories",
+   "brand": "Apple",
+   "rating": 3.47,
+   "tags": [
+    "electronics",
+    "over-ear headphones"
+   ]
+  }
+ ],
+ "total": 1,
+ "skip": 0,
+ "limit": 1
+}

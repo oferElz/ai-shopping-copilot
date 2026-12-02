@@ -1,0 +1,77 @@
+{
+ "products": [
+  {
+   "id": 88,
+   "title": "Nike Air Jordan 1 Red And Black",
+   "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+   "price": 149.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Nike",
+   "rating": 4.77,
+   "tags": [
+    "footwear",
+    "athletic shoes"
+   ]
+  },
+  {
+   "id": 89,
+   "title": "Nike Baseball Cleats",
+   "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+   "price": 79.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Nike",
+   "rating": 3.88,
+   "tags": [
+    "footwear",
+    "sports cleats"
+   ]
+  },
+  {
+   "id": 90,
+   "title": "Puma Future Rider Trainers",
+   "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+   "price": 89.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Puma",
+   "rating": 4.9,
+   "tags": [
+    "footwear",
+    "casual shoes"
+   ]
+  },
+  {
+   "id": 91,
+   "title": "Sports Sneakers Off White & Red",
+   "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+   "price": 119.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Off White",
+   "rating": 4.77,
+   "tags": [
+    "footwear",
+    "athletic shoes"
+   ]
+  },
+  {
+   "id": 92,
+   "title": "Sports Sneakers Off White Red",
+   "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+   "price": 109.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+   "category": "mens-shoes",
+   "brand": "Off White",
+   "rating": 4.69,
+   "tags": [
+    "footwear",
+    "casual shoes"
+   ]
+  }
+ ],
+ "total": 5,
+ "skip": 0,
+ "limit": 5
+}

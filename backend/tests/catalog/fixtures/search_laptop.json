@@ -1,0 +1,73 @@
+{
+ "products": [
+  {
+   "id": 78,
+   "title": "Apple MacBook Pro 14 Inch Space Grey",
+   "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+   "price": 1999.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+   "category": "laptops",
+   "brand": "Apple",
+   "rating": 3.65,
+   "tags": [
+    "laptops",
+    "apple"
+   ]
+  },
+  {
+   "id": 79,
+   "title": "Asus Zenbook Pro Dual Screen Laptop",
+   "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+   "price": 1799.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+   "category": "laptops",
+   "brand": "Asus",
+   "rating": 3.95,
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 80,
+   "title": "Huawei Matebook X Pro",
+   "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+   "price": 1399.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+   "category": "laptops",
+   "brand": "Huawei",
+   "rating": 4.98,
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 81,
+   "title": "Lenovo Yoga 920",
+   "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+   "price": 1099.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+   "category": "laptops",
+   "brand": "Lenovo",
+   "rating": 2.86,
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 82,
+   "title": "New DELL XPS 13 9300 Laptop",
+   "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+   "price": 1499.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+   "category": "laptops",
+   "brand": "Dell",
+   "rating": 2.67,
+   "tags": [
+    "laptops"
+   ]
+  }
+ ],
+ "total": 5,
+ "skip": 0,
+ "limit": 5
+}

@@ -1,0 +1,231 @@
+{
+ "products": [
+  {
+   "id": 121,
+   "title": "iPhone 5s",
+   "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+   "price": 199.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Apple",
+   "rating": 2.83,
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 122,
+   "title": "iPhone 6",
+   "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+   "price": 299.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Apple",
+   "rating": 3.41,
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 123,
+   "title": "iPhone 13 Pro",
+   "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+   "price": 1099.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Apple",
+   "rating": 4.12,
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 124,
+   "title": "iPhone X",
+   "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+   "price": 899.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Apple",
+   "rating": 2.51,
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 125,
+   "title": "Oppo A57",
+   "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+   "price": 249.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Oppo",
+   "rating": 3.94,
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 126,
+   "title": "Oppo F19 Pro Plus",
+   "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+   "price": 399.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Oppo",
+   "rating": 3.51,
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 127,
+   "title": "Oppo K1",
+   "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+   "price": 299.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Oppo",
+   "rating": 4.25,
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 128,
+   "title": "Realme C35",
+   "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+   "price": 149.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Realme",
+   "rating": 4.2,
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 129,
+   "title": "Realme X",
+   "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+   "price": 299.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Realme",
+   "rating": 3.7,
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 130,
+   "title": "Realme XT",
+   "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+   "price": 349.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Realme",
+   "rating": 4.58,
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 131,
+   "title": "Samsung Galaxy S7",
+   "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+   "price": 299.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Samsung",
+   "rating": 3.3,
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 132,
+   "title": "Samsung Galaxy S8",
+   "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+   "price": 499.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Samsung",
+   "rating": 4.4,
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 133,
+   "title": "Samsung Galaxy S10",
+   "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+   "price": 699.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Samsung",
+   "rating": 3.06,
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 134,
+   "title": "Vivo S1",
+   "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+   "price": 249.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Vivo",
+   "rating": 3.5,
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  },
+  {
+   "id": 135,
+   "title": "Vivo V9",
+   "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+   "price": 299.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Vivo",
+   "rating": 3.6,
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  },
+  {
+   "id": 136,
+   "title": "Vivo X21",
+   "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+   "price": 499.99,
+   "thumbnail": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+   "category": "smartphones",
+   "brand": "Vivo",
+   "rating": 4.26,
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  }
+ ],
+ "total": 16,
+ "skip": 0,
+ "limit": 16
+}
