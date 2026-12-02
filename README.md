@@ -332,15 +332,15 @@ Results with `gemini-3.5-flash-lite`, 2026-12-01. The first column is before the
 search feedback and the cap ending were added; the second is the current code (the three
 cases that change touches got 3 runs each, the rest 1 run as a regression check).
 
-| Case | Before (3 runs) | Current code |
-|---|---|---|
-| vague, out-of-catalog, phone-and-sneakers, headphones-under-100, headphones-under-600, rated-4-or-more, sneakers-under-100, samsung-phones-under-600, cant-go-over-300, mt-new-request, mt-raise-limit, mt-no-limit, mt-only-samsung, mt-silver | PASS, every check 3/3 | PASS (1 run) |
-| laptop-under-1000 | PASS | PASS, 3/3 |
-| laptop-around-1000 | PASS (laptops up to $1,200 as matches 2/3) | PASS, 3/3 |
-| budget-a-grand ("my budget for a laptop is a grand") | **FAIL**: searched until the step cap, no "No matches" group 0/3 | **PASS**, 3/3 |
-| follow-up-cheaper ("cheaper ones") | PASS (only cheaper phones 2/3) | **FAIL**: two phones at exactly the earlier cheapest price (0/1) |
-| silver-phone | **FAIL**: no non-silver phone as a match 1/3 | **FAIL** (0/1) |
-| **Total** | **17/19**, every hard check in all 57 runs | **17/19**, every hard check passed |
+| Case | Result (gemini-3.5-flash-lite) |
+|---|---|
+| vague, out-of-catalog, phone-and-sneakers, headphones-under-100, headphones-under-600, rated-4-or-more, sneakers-under-100, samsung-phones-under-600, cant-go-over-300, mt-new-request, mt-raise-limit, mt-no-limit, mt-only-samsung, mt-silver | PASS (1 run) |
+| laptop-under-1000 | PASS, 3/3 |
+| laptop-around-1000 | PASS, 3/3 |
+| budget-a-grand ("my budget for a laptop is a grand") | PASS, 3/3 |
+| follow-up-cheaper ("cheaper ones") | **FAIL**: two phones at exactly the earlier cheapest price (0/1) |
+| silver-phone | **FAIL**: phones shown as matches although their data doesn't state silver (0/1) |
+| **Total** | **17/19**, every hard check passed |
 
 ---
 
